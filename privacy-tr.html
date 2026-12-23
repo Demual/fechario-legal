@@ -32,7 +32,7 @@
 <body>
 
 <h1>Fechario gizlilik politikası</h1>
-<p>Son güncelleme: 22 Aralık 2026</p>
+<p>Son güncelleme: 23 Aralık 2026</p>
 <nav class="idiomas" aria-label="Diğer diller">Diğer diller: <a href="privacy-id.html" lang="id">Bahasa Indonesia</a> · <a href="privadesa-ca.html" lang="ca">Català</a> · <a href="datenschutz-de.html" lang="de">Deutsch</a> · <a href="privacy-en.html" lang="en">English</a> · <a href="privacidad-es.html" lang="es">Español</a> · <a href="confidentialite-fr.html" lang="fr">Français</a> · <a href="privacy-it.html" lang="it">Italiano</a> · <a href="privacidade-pt.html" lang="pt">Português</a> · <a href="privacy-ru.html" lang="ru">Русский</a> · <a href="privacy-ar.html" lang="ar" dir="rtl">العربية</a> · <a href="privacy-hi.html" lang="hi">हिन्दी</a> · <a href="privacy-zh.html" lang="zh">中文</a> · <a href="privacy-ja.html" lang="ja">日本語</a> · <a href="privacy-ko.html" lang="ko">한국어</a></nav>
 <p>Fechario, süresi dolan şeyleri (garantiler, araç muayeneleri, sigortalar, belgeler, abonelikler ve son kullanma tarihleri) kaydetmek ve süreleri dolmadan önce hatırlatma almak için JR Soft'un (bundan sonra “biz”) geliştirdiği bir uygulamadır.</p>
 <h2>1. Özet</h2>
@@ -107,11 +107,12 @@
 - <strong>IP adresi</strong>; bundan <strong>yaklaşık bir konum</strong> çıkarılır;
 - <strong>cihaz kimlikleri</strong>: reklam kimliği ve app set ID;
 - <strong>uygulamayla ve reklamlarla etkileşimlerin</strong> (örneğin açılışlar ve dokunmalar);
-- <strong>teşhis verileri</strong> (uygulamanın ve SDK'nın performansı).</p>
+- kilitlenme günlükleri, açılış süresi, donmalar ve enerji tüketimi gibi <strong>teşhis verileri</strong>.</p>
 <p>Uygulama, reklam isteklerine kaydettiklerinden hiçbir şey eklemez.</p>
 <p>JR Soft verilerini almaz ve saklamaz (bize gönderdiğin e-postalar dışında) ve verilerini içeren listeleri veya veritabanlarını kimseye vermez. Reklamları göstermek ve ölçmek için Google'ın reklam SDK'sı (AdMob), yukarıda açıklandığı gibi, cihaz tanımlayıcılarını ve diğer teknik verileri kendisi toplar ve Google'a gönderir. ABD'deki bazı gizlilik yasaları, bir üçüncü tarafın SDK'sının bu verileri kişiselleştirilmiş reklam için toplamasına izin vermeyi kişisel verilerin “satışı” veya “paylaşılması” olarak kabul eder; orada yaşıyorsan buna itiraz edebilirsin (bkz. bölüm 12, “ABD'de yaşayanlar”).</p>
 <p>Daha fazla bilgi: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></p>
 <p><strong>Kesin coğrafi konum.</strong> Reklam onay mesajını Google, tüm reklam ortakları için ortak olan bir metinle gösterir; bu yüzden mesajda kesin coğrafi konumdan söz edilir. Bu uygulamanın konum izni yoktur ve SDK'ya GPS konumunu vermez. Google'a göre reklam SDK'sı yalnızca IP adresinden çıkarılan yaklaşık konumu kullanır. Bu kullanımı “Seçenekleri yönet” bölümünden reddedebilirsin.</p>
+<p>Sendeki uygulama sürümüne bağlı olarak, gösterilecek bir Google reklamı olmadığında ve ortalama olarak bannerın her beş değişiminden birinde, onun yerine JR Soft'un başka bir uygulamasının reklamı çıkar. Bu reklam uygulamanın içindedir: hiçbir şey indirilmez, hiçbir veri gönderilmez ve reklama dokunmak, yalnızca Fechario uygulamasından ve bu reklamdan geldiğini belirten, sana ait hiçbir veri içermeyen bir etiketle Google Play'i açar. Sende zaten olan bir uygulamanın reklamını göstermemek için uygulama, hiçbir izin istemeden ve başka hiçbir uygulamayı görmeden, telefonda JR Soft uygulamalarının yüklü olup olmadığına bakar; bu bilgi telefondan çıkmaz. Uygulama, “JR Soft'un diğer uygulamaları” bölümünün yaptığı gibi ülkeye de bakar; böylece yalnızca o ülkede sunulan uygulamaların reklamını gösterir.</p>
 <p><strong>Google ML Kit.</strong> Fotoğraflardaki metni okur ve istersen ürünü arka plandan ayırır; bunu telefonun kendisinde yapar. Görüntüler ve metin <strong>telefondan çıkmaz</strong>. SDK, teşhis ve kullanım analizi için Google'a şifreli olarak şunları gönderir:
 - cihaz verileri (üretici, model ve Android sürümü) ile uygulama verileri (paket adı ve sürüm);
 - bu kuruluma ait kimlikler;
@@ -140,6 +141,7 @@
 <h2>9. Saklama süresi</h2>
 <ul>
 <li>Kaydettiklerin, sen silene ya da uygulamayı kaldırana kadar telefonunda saklanır.</li>
+<li>Fotoğraf eklediğinde, yedek aldığında veya yedeği geri yüklediğinde ya da tabloyu dışa aktardığında uygulama kendi özel klasöründe geçici dosyalar oluşturur. 1.0.4 sürümünden itibaren işi bitince bunları siler. Geriye bir dosya kalırsa (örneğin Android uygulamayı yarıda kapattığı için), en az bir saat geçtikten sonraki ilk açılışında onu siler.</li>
 <li>Bize gönderdiğin e-postalar, sana yanıt vermek için gereken süre boyunca ve en fazla son yanıttan itibaren bir yıl saklanır.</li>
 <li>Google SDK'larının topladığı veriler Google'ın politikasına göre saklanır.</li>
 </ul>
